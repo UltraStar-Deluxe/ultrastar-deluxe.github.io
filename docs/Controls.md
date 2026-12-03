@@ -49,6 +49,7 @@ docs_order: 10
 | [Page down] | jump to first artist with the next letter/digit |
 | [Page up] | jump to last artist with the previous letter/digit |
 | [Spacebar] | when a duet song is selected, switch first and second voice |
+| [F5] | Reload songs |
 
 #### Player selection screen
 
