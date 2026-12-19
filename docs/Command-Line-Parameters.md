@@ -30,6 +30,9 @@ The following parameters are possible. They can be joined in any possible way.
 - `-Songpath <PATH>`   : Same as config Songpath.
                          Example: `-SongPath "C:\Ultrastar Songs"`
 
+- `-Song <FILE>`       : Sing one song and exit.
+                         Example: `-Song "C:\Ultrastar Songs\An Artist - A Title\notes.txt"`
+
 - `-ConfigFile <FILE>` : Load configuration file [File] instead of config.ini.
                          The path to the file has to exist.
                          Example: `-ConfigFile config.SongCreation.ini`
