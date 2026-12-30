@@ -38,6 +38,24 @@ $on-laptop:        800px;
 // Import partials from the `minima` theme.
 @import "minima";
 
+.screenshots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $spacing-unit * 0.5;
+  margin-bottom: $spacing-unit;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+  }
+
+  @include media-query($on-palm) {
+    grid-template-columns: 1fr;
+  }
+}
+
 .section-docs .wrapper {
   max-width: 1180px;
 }

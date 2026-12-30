@@ -1,0 +1,52 @@
+---
+layout: page
+title: Screenshots
+permalink: /screenshots/
+menu: main
+screenshots:
+  Singing:
+    song_selection.jpg: Song selection
+    song_4_player.jpg: Four players
+    song_6_player.jpg: Six players
+    song_6_player_projectm.jpg: Six players with projectM visualizations
+    song_score.jpg: Song scores
+    stats.jpg: Game statistics
+  Game modes:
+    solo_setup.jpg: Solo player selection
+    party_mode_setup_1.jpg: Party mode settings
+    party_mode_setup_2.jpg: Choosing party rounds
+    party_mode.jpg: Team scores in party mode
+    tournament_setup.jpg: Tournament player selection
+    tournament.jpg: Tournament bracket
+  Menus and tools:
+    launch.jpg: Startup screen
+    main_menu.jpg: Main menu
+    song_menu.jpg: Song menu
+    editor.jpg: Song editor
+    songlist_1.jpg: Jukebox song list with video
+    songlist_2.jpg: Jukebox song list without video
+  Options:
+    options_game.jpg: Game settings
+    options_graphic.jpg: Graphics settings
+    options_sound.jpg: Sound settings
+    options_record.jpg: Microphone settings
+    options_webcam.jpg: Webcam settings
+    options_webcam_preview.jpg: Webcam preview
+    options_jukebox.jpg: Jukebox settings
+    options_advanced.jpg: Advanced settings
+---
+
+<p>Select a screenshot to view it at full size.</p>
+
+{% for group in page.screenshots %}
+  <h2>{{ group[0] }}</h2>
+  <div class="screenshots">
+    {% for screenshot in group[1] %}
+      {% assign url = screenshot[0] | prepend: "/images/screenshots/" | relative_url %}
+      <a href="{{ url }}">
+        <img src="{{ url }}" alt="" loading="lazy" />
+        {{ screenshot[1] }}
+      </a>
+    {% endfor %}
+  </div>
+{% endfor %}
